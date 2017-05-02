@@ -21,7 +21,7 @@ Here you will find a complete walkthrough and all the requirements needed to set
 
 2. Download source code on the Pi
 * Installing Git: `sudo apt-get install git-core`
-* clone this git repository: `git clone git:https://github.com/jeroennijhuis/RubiksCubeSolver.git`
+* clone this git repository: `git clone https://github.com/jeroennijhuis/RubiksCubeSolver.git`
 
 
 
